@@ -9,7 +9,7 @@ case "${1:-}" in
   *) echo "Usage: $0 [--both|--codex|--claude]" >&2; exit 2 ;;
 esac
 
-REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 SOURCE="$REPO_DIR/skills/daily-git-coach"
 
 install_link() {
