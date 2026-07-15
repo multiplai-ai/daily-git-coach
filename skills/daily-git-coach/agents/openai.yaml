@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Git Coach"
+  short_description: "Beginner-safe coaching for everyday Git work"
+  default_prompt: "Use daily-git-coach to explain my repository state and guide me through the next safe Git step."
